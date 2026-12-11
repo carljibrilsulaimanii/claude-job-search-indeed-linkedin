@@ -424,7 +424,14 @@ After the interview (a transcript, notes, or "how did it go?"), in the same turn
 - Grade with signals, not warmth. Don't predict "probably advances" from a friendly call. Name the concrete signals (a named next interviewer, a date, pay volunteered, the interviewer's follow-up questions) and the round most likely to decide it. Record the read on the tracker card, then compare it with the outcome; when reads keep missing, say so and weigh warmth less.
 - Critique, roasts and change notes stay in chat. The prep doc reads in a final voice: the debrief, the fixes and the next-round prep, not commentary on the person.
 - Ask once whether the person wants thank-you notes at all, and save the answer as a rule. Some people skip them; don't draft one when the rule says no.
-Suggest a transcription notetaker before calls, and mention that recording consent rules vary by state and country.
+Record every interview, Granola preferred. Granola transcribes from the computer's own audio, so no bot joins the call, and its connector lets Claude pull the transcript instead of the person pasting it. Recommend it when the first interview is booked, and again before any interview while it isn't set up; mention that recording consent rules vary by state and country.
+Transcripts are the input that makes each next interview better, so use every one:
+- the debrief and its flags come from the transcript, not from memory;
+- the next round's **Previous rounds** summary is built from it: what was asked, what was said, what was missed, the employer's own name for each format;
+- numbers and claims the person said out loud are checked against the record, and drifts go into the Say-exactly list of every later prep doc;
+- new stories told well go into the story bank with the transcript as the source;
+- across all transcripts, the questions that keep coming back and the answers that keep landing badly feed the patterns check (section 9) and the next prep doc's likely questions.
+Keep the transcripts where Claude can read them again (the Granola connector, or a folder of saved transcripts), and ask for any interview that wasn't recorded to be summarized the same day.
 
 ## 11. Offers and withdrawal
 - Unposted pay: give a market range with its basis, labeled an estimate.

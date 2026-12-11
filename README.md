@@ -43,7 +43,7 @@ Built by [Jibril Sulaiman](https://github.com/carljibrilsulaimanii).
 - [Before you start](#before-you-start)
 - [Setup, step by step](#setup-step-by-step)
   - [Step 1. Connect Indeed](#step-1-connect-indeed)
-  - [Optional: Connect Granola for interview transcripts](#optional-connect-granola-for-interview-transcripts)
+  - [Recommended: Record every interview with Granola](#recommended-record-every-interview-with-granola)
   - [Step 2. Install the LinkedIn extension](#step-2-install-the-linkedin-extension)
   - [Step 3. Sign in to LinkedIn on the first tool call](#step-3-sign-in-to-linkedin-on-the-first-tool-call)
   - [Step 4. Add the job-search skill](#step-4-add-the-job-search-skill)
@@ -77,7 +77,7 @@ the checklist in order and report after each item. Rules:
 | 4 | Open the Downloads folder and give the exact file name | Install it: **Settings → Extensions**, drag the file in, confirm. Then **Customize → Connectors → MCP Server for LinkedIn**, switch the toggle to **Enabled**, and switch off `send_message` and `connect_with_person` if they only want search. Quit Claude Desktop from the tray and reopen it. | [Step 2c–2e](#step-2-install-the-linkedin-extension) |
 | 5 | After the restart, check that the LinkedIn tools are connected (19 tools). Run one short `search_jobs` call. If it reports setup in progress, wait a minute or two and retry. | Sign in to LinkedIn in the window that opens, including 2FA | [Step 3](#step-3-sign-in-to-linkedin-on-the-first-tool-call) |
 | 6 | Zip [`skills/job-search/`](skills/job-search/) from this repo so `job-search/SKILL.md` is at the top of the zip, and put it in Downloads. For Claude Code use, also copy the folder to `~/.claude/skills/job-search`. | **Customize → Skills → + Add**, upload the zip, and make sure **job-search** is on | [Step 4](#step-4-add-the-job-search-skill) |
-| 6b | Optional: check whether the Granola connector is connected (`list_meetings`, `get_meeting_transcript`). If it isn't, ask whether they want interview transcripts. | If yes: **Customize → Connectors → Granola → Connect**, sign in, and install the Granola app | [Optional: Granola](#optional-connect-granola-for-interview-transcripts) |
+| 6b | Recommended: check whether the Granola connector is connected (`list_meetings`, `get_meeting_transcript`). If it isn't, recommend it: every interview's transcript feeds the next round's prep. | **Customize → Connectors → Granola → Connect**, sign in, and install the Granola app | [Recommended: Granola](#recommended-record-every-interview-with-granola) |
 | 7 | Run the ✅ checks from Steps 1–4 and report which pass | Start a new chat with their resume: *"Find jobs I'm qualified for."* | [Step 5](#step-5-run-your-first-search) |
 
 ## Why it exists
@@ -200,9 +200,22 @@ spreadsheet.
 returns real postings with working apply links, and `get_resume` returns your current
 resume.
 
-### Optional: Connect Granola for interview transcripts
+### Recommended: Record every interview with Granola
 
-About 5 minutes. Worth doing before your first interview.
+About 5 minutes. Do it before your first interview.
+
+Recording is what lets each interview build on the last. Later rounds refer back to earlier
+ones ("how was the case study?"), and an answer that drifted in round one tends to drift
+again in round two. With a transcript of every call, Claude can:
+
+- write the debrief from what was actually said, not from memory;
+- open the next round's prep with a **Previous rounds** summary you read five minutes before
+  the call: who you met, what they asked, what you said, what you missed, and the
+  employer's own name for each format;
+- catch numbers and claims that drifted from your resume and add them to the next prep
+  doc's "say exactly" list;
+- add stories you told well to your story bank, and spot the questions that keep coming
+  back across employers.
 
 Granola is an AI notepad that transcribes your calls from your computer's own audio, so
 no bot joins the meeting. With its Claude connector, Claude can pull each interview's
@@ -468,7 +481,7 @@ order:
 | 4 | Claude builds an **interview prep doc** (a Claude Doc when available) and links it from the card's **Latest:** box | A link in the chat and on the card |
 | 5 | The tracker's counts and the Applied notes box update: who's interviewing, who's declined | The masthead, stat rail and **Already Applied** notes |
 | 6 | Claude recommends recording the call with Granola if it isn't connected, with the consent reminder | In the chat |
-| 7 | **After the call:** Claude reads the Granola transcript (or one you paste), adds a dated debrief to the top of the prep doc, drafts a thank-you note, builds the next round's prep doc and updates the card | The prep doc, the chat, and the card's **Latest:** box |
+| 7 | **After the call:** Claude reads the Granola transcript (or one you paste), adds a dated debrief to the top of the prep doc, drafts a thank-you note, builds the next round's prep (opening with a **Previous rounds** summary drawn from the transcripts) and updates the card | The prep doc, the chat, and the card's **Latest:** box |
 
 **What's in the prep doc.** Every prep doc has the same sections in the same order, so
 you can compare one with the last. A section that was in an earlier doc is never dropped,
