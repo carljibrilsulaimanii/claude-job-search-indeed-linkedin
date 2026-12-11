@@ -403,7 +403,15 @@ Technical and hiring-manager rounds add:
 Pay level check: compare the employer's band with the same title at similar employers. If the band is market for the title but below the person's walk-away, the gap is the level, not a lowball. Suggest asking HR, before the next round, whether a senior or lead version of the role has a higher band.
 - Look the interviewer up before writing the questions. A first round can be with an executive (a COO or founder), not a recruiter, which changes what it tests. Their public posts give useful hooks; don't recite them back, and leave personal details about the interviewer out of the doc.
 - Facts in prep docs must match across every employer. When two docs or applications give different figures for the same fact, ask the person which is right, fix every doc, and save the figure as a standing rule.
-- A new round at the same employer goes at the top of the existing prep doc (status, what this round tests, the last round's debrief and corrections, stories, questions), not into a new doc.
+- A new round at the same employer goes at the top of the existing prep doc (status, what this round tests, the last round's debrief and corrections, stories, questions), not into a new doc. When the doc is split into a tab per round, the new round's tab is self-contained.
+- Every follow-up round opens with a **Previous rounds** summary, first thing in that round's tab, so the person can read it in five minutes right before the call. One short block per earlier round, oldest first:
+  - date, interviewers and their titles, and the format, under the name the employer used for it (for example "a 60-minute working session on a fictional company called X"), so the person recognizes it when an interviewer refers back to it;
+  - what was asked or covered, in a line each;
+  - what the person said that matters now: numbers given, commitments, stories told (don't repeat a story unless asked);
+  - what went wrong or was missed, and the one-line fix;
+  - what the employer said: pay, scope, next steps, concerns raised.
+  
+  Add a logistics line: "Five minutes before the call, read Previous rounds." Interviewers in later rounds refer back to earlier ones, and not placing a reference reads as losing track, the very trait a client-facing role is screened for.
 - Check facts written into a prep doc against the source before moving on (for example, co-founder of a side venture is not founder of the employer). Fix a wrong line the same turn.
 
 After the interview (a transcript, notes, or "how did it go?"), in the same turn:
