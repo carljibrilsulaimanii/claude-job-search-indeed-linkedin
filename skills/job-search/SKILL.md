@@ -40,11 +40,21 @@ Do this once per session, before the first search.
 - **Installed version:** if you can read the person's files (Claude Code), read `"version"` from the extension's `manifest.json`:
   - Windows: `%APPDATA%\Claude\Claude Extensions\local.mcpb.daniel-sticker.linkedin-mcp-server\manifest.json`
   - macOS: `~/Library/Application Support/Claude/Claude Extensions/local.mcpb.daniel-sticker.linkedin-mcp-server/manifest.json`
+  - Windows, Microsoft Store install: the data folder is `%LOCALAPPDATA%\Claude-Data\claude_<id>\` instead of `%APPDATA%\Claude\`; the extension sits in `Claude Extensions\` under it.
+  - A second Claude Desktop window started with its own data folder (`--user-data-dir`, for a second account) has its own `Claude Extensions` folder. Check the folder of the window this session runs in.
 
-  Otherwise, ask them to open Customize → Connectors → MCP Server for LinkedIn → **View details** and read the version. While they're there, check that the toggle says **Enabled**. A **Disabled** extension is the usual reason the LinkedIn tools are missing.
+  Otherwise, ask them to open Customize → Connectors → MCP Server for LinkedIn → **View details** and read the version. While they're there, check that the toggle says **Enabled**. A **Disabled** extension is the usual reason the LinkedIn tools are missing. The other usual reason: the person set up a second Claude Desktop window with its own data folder, and the extension was only ever installed in the first one. Install it in the second window too, or copy its folder under `Claude Extensions`, its file under `Claude Extensions Settings` and its entry in `extensions-installations.json`, then restart that window.
 - **The server's own notice:** when it's a minor version or more behind (or two or more patch releases), the server adds a line to the first LinkedIn tool result of a session: *"Update available: mcp-server-linkedin X is out (you are on Y)…"*. If you see it, relay it. Don't drop it.
 
-**If they're behind:** before searching, tell them both version numbers and how to update: download the latest `.mcpb` from the releases link above, install it under Settings → Extensions, then quit Claude Desktop from the tray icon and reopen it. Then let them choose to update first or continue on the old version. Don't download or install anything for them. If they continue and LinkedIn results look thin or broken, say the old version is the likely cause rather than concluding the market is empty.
+**If they're behind:** tell them both version numbers, then do the update when they ask (Claude Code can):
+1. **Download** the `.mcpb` asset from the latest release (the API's `assets[].browser_download_url`, only from `github.com/stickerdaniel/linkedin-mcp-server`) into its own new folder. State the file name, source and size.
+2. **Check it before use:** it is a zip; read its `manifest.json` (without running anything in it) and confirm `name` is `linkedin-mcp-server`, `author.name` is Daniel Sticker and `version` matches the release. Record its SHA-256.
+3. **Wait for LinkedIn work to finish.** Installing restarts the LinkedIn server, and quitting the app stops this session and any helper running in it. Never install or restart in the middle of a search or application.
+4. **Install** it in the window this session runs in: Settings → Extensions → install from file (computer use, or the person does it). Double-clicking the file usually does nothing on Windows. With two Claude Desktop windows, install it in each window that uses LinkedIn.
+5. **Restart:** the person quits Claude Desktop from the tray icon and reopens it. Claude can't restart the window it runs in.
+6. **Confirm:** read the manifest's version again and run one LinkedIn tool call. The LinkedIn sign-in lives in `~/.linkedin-mcp`, outside the extension, so it normally carries over.
+
+If they'd rather keep the old version for now, continue; if LinkedIn results look thin or broken, say the old version is the likely cause rather than concluding the market is empty.
 
 If both version checks are unavailable (no network, no file access), say so in one line and continue.
 
